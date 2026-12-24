@@ -32,8 +32,7 @@
     b.addEventListener('click', function () { setLang(b.getAttribute('data-lang')); });
   });
   var saved = store.get('lang');
-  var nav = (navigator.language || 'ar').slice(0, 2);
-  setLang(saved || (dict[nav] ? nav : 'ar'));
+    setLang(saved || 'ar');
 
   // ---- theme ----
   var saveTheme = store.get('theme');
