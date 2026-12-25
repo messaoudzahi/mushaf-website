@@ -87,5 +87,12 @@
       "source": "/tafseer-api/:path*",
       "destination": "http://api.quran-tafseer.com/:path*"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/download",
+      "destination": "https://github.com/messaoudzahi/mushaf-releases/releases/latest/download/mushaf.apk",
+      "permanent": false
+    }
   ]
 }

@@ -35071,8 +35071,8 @@ _.a=a
 _.b=b
 _.c=c
 _.d=d},
-bjc(a){if(A.asq(a).geG()!=="ar")return"0.1.5"
-return new A.a5(A.b("0.1.5".split(""),t.s),new A.agx(),t.a4).od(0)},
+bjc(a){if(A.asq(a).geG()!=="ar")return"0.1.6"
+return new A.a5(A.b("0.1.6".split(""),t.s),new A.agx(),t.a4).od(0)},
 wW:function wW(a){this.a=a},
 agx:function agx(){},
 RF:function RF(a,b,c,d,e){var _=this
@@ -123681,7 +123681,7 @@ p.a.toString
 s=5
 return A.f(A.b5s(),$async$jF)
 case 5:m=a2
-l=A.aHa().R("https://raw.githubusercontent.com/messaoudzahi/mushaf-warsh-data/main/catalog.json")
+l=A.aHa().R("/editions/catalog.json")
 k=A.b12()
 if(k==null)k=new A.rV(A.b([],t.O))
 j=$.a8()
