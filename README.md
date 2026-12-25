@@ -4,7 +4,7 @@ Static site for the Al-Mushaf Ash-Sharif app, hosted on Vercel (no build step on
 
 - `/` — landing page (Arabic/RTL by default, English and French, light/dark theme).
 - `/app/` — the Flutter **web build** of the app.
-- `/editions/` — the edition packs the web app downloads (`catalog.json`, `azraq.zip`, `madinah.zip`), served from the same origin so no CORS is needed.
+- `/editions/` — the editions the web app reads **on demand** (`catalog.json` plus `<id>/pages/NNN.webp` and `<id>/{surahs,pages,regions,sections}.json`). Nothing is downloaded or stored in the browser.
 - `/tafseer-api/*` — a Vercel rewrite to `http://api.quran-tafseer.com` (the API is plain HTTP; browsers block that from an HTTPS page).
 
 ## Run locally
@@ -20,16 +20,16 @@ From the app repo's `mushaf_app/` folder, with Flutter installed:
 
     flutter build web --release --no-wasm-dry-run \
       --dart-define=TAFSIR_BASE_URL=/tafseer-api \
-      --dart-define=CATALOG_URL=/editions/catalog.json \
+      --dart-define=REMOTE_EDITIONS=/editions \
       --base-href /app/
     rm -rf <this-repo>/app && cp -r build/web <this-repo>/app
 
 Then commit and push `app/`.
 
 ## Update the editions
-- `editions/catalog.json` lists the editions the **web** app offers; each `url` is relative to the catalog.
-- Only packs under GitHub's 100 MB file limit can live here. Azraq (~74 MB) and Madinah (~52 MB) fit; **Asbahani (~102 MB) does not**, so it is Android-only until it is split or re-compressed.
-- After replacing a zip, update its `size` (and `version`) in `catalog.json`.
+- `editions/catalog.json` lists the editions (all three: Asbahani, Azraq, Madinah); `url` is unused by the web app.
+- To refresh an edition, unpack its pack zip (the same zip the Android app downloads) into `editions/<id>/`, keeping only `pages/NNN.webp` and the four JSON files.
+- Pages are fetched one by one, so there is no per-file size problem and no browser-side offline copy on the web.
 
 ## Download button (landing page)
 Edit `js/config.js` and set `downloadUrl` to a **public** APK link. While empty, the button shows "link coming soon". The app repo is private, so its release assets can't be linked directly.

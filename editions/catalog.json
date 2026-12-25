@@ -1,12 +1,21 @@
 {
  "editions": [
   {
+   "id": "asbahani",
+   "name": "ورش عن نافع من طريق الأصبهاني",
+   "tariq": "asbahani",
+   "version": 5,
+   "size": 101716923,
+   "url": "asbahani.zip",
+   "frame": false
+  },
+  {
    "id": "azraq",
    "name": "مصحف ورش من طريق الأزرق",
    "tariq": "azraq",
    "version": 2,
    "size": 73867988,
-   "url": "/editions/azraq.zip",
+   "url": "azraq.zip",
    "frame": false
   },
   {
@@ -15,7 +24,7 @@
    "riwaya": "hafs",
    "version": 1,
    "size": 51863247,
-   "url": "/editions/madinah.zip",
+   "url": "madinah.zip",
    "frame": false
   }
  ]
