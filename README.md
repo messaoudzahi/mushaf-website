@@ -27,9 +27,20 @@ From the app repo's `mushaf_app/` folder, with Flutter installed:
 Then commit and push `app/`.
 
 ## Update the editions
-- `editions/catalog.json` lists the editions (all three: Asbahani, Azraq, Madinah); `url` is unused by the web app.
-- To refresh an edition, unpack its pack zip (the same zip the Android app downloads) into `editions/<id>/`, keeping only `pages/NNN.webp` and the four JSON files.
-- Pages are fetched one by one, so there is no per-file size problem and no browser-side offline copy on the web.
+- `editions/catalog.json` lists the editions (Asbahani, Azraq, Madinah). The web app only reads `id`, `name`, `riwaya`, `tariq` and `frame` from it; `url`, `size` and `version` are informational.
+- **Keep the data identical to the packs the Android app downloads** (the ones published in the `mushaf-warsh-data` repo's releases and catalog). To refresh an edition, download its published zip, unpack it into `editions/<id>/`, and keep only `pages/NNN.webp` and the four JSON files (`surahs`, `pages`, `regions`, `sections`). Don't copy from a local `dist/` build: it may differ from what was published.
+- Current data: Asbahani v6 (surah 2 ayah regions relabelled to the app's Warsh numbering, see `tools/fix_asbahani_baqarah.py` in the app repo), Azraq v2, Madinah v1.
+- Pages are fetched one by one, so there is no per-file size problem.
+
+## Caching (`vercel.json`)
+- `/editions/<id>/pages/*` (images): 7 days.
+- `/editions/**/*.json`: always revalidated, so a data fix shows up on the next reload.
+- `/app/canvaskit/*`, `/app/assets/*`: 1 day.
+After a data change, visitors with an older cached copy may need one hard refresh (Ctrl+Shift+R).
+
+## Web limitations
+- Audio is streamed from mp3quran.net only; there is no offline audio on the web (the "offline audio" setting is hidden).
+- No offline reading: pages always come over the network. Reminders are Android-only.
 
 ## Download button (landing page)
 Edit `js/config.js` and set `downloadUrl` to a **public** APK link. While empty, the button shows "link coming soon". The app repo is private, so its release assets can't be linked directly.
