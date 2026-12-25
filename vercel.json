@@ -1,5 +1,5 @@
 {
-  "cleanUrls": true,
+  "cleanUrls": false,
   "headers": [
     {
       "source": "/fonts/(.*)",
@@ -34,6 +34,10 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/tafseer-api/tafseer/",
+      "destination": "http://api.quran-tafseer.com/tafseer/"
+    },
     {
       "source": "/tafseer-api/:path*",
       "destination": "http://api.quran-tafseer.com/:path*"
