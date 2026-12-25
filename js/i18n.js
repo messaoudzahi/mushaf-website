@@ -31,13 +31,13 @@ window.I18N = {
     "cta.button": "Download APK", "cta.soon": "The download link will be added soon.",
     "cta.install": "Android may ask you to allow installs from this source the first time.",
     "credits.title": "Sources and rights", "credits.lead": "This app is a tool for reading and learning; all content below belongs to its owners and we don't claim it.",
-    c1: "Mushaf page images: the Madinah Mushaf of the King Fahd Complex for the Printing of the Holy Quran, and the printed Aṣbahānī edition — rights belong to their publishers and they are not distributed with this site.",
+    c1: "Mushaf page images: the Madinah Mushaf of the King Fahd Complex for the Printing of the Holy Quran, the printed Aṣbahānī edition and the Azraq mushaf — rights belong to their publishers and owners; shown here in the web reader for reading and study only.",
     c2: "Warsh text: Quranic Universal Library (QUL) by Tarteel — under its terms.",
     c3: "Recitations: the mp3quran.net API — rights belong to the reciters and the service; streamed, not stored in the repository.",
     c4: "Tafsir: api.quran-tafseer.com — each tafsir belongs to its authors and publishers.",
     c5: "Juz and hizb positions: alquran.cloud. Hadith: fawazahmed0/hadith-api.",
     c6: "The “Amiri Quran” font is licensed under the SIL Open Font License 1.1 and is used on this site.",
-    "credits.note": "If you are a rights holder and want something removed or re-attributed, please contact us.",
+    "credits.note": "If you are a rights holder and want something removed or re-attributed, please contact us and we will respond promptly.",
     "footer.top": "Back to top ↑"
   },
   fr: {
@@ -71,13 +71,13 @@ window.I18N = {
     "cta.button": "Télécharger l’APK", "cta.soon": "Le lien de téléchargement sera ajouté bientôt.",
     "cta.install": "Android peut vous demander d’autoriser l’installation depuis cette source la première fois.",
     "credits.title": "Sources et droits", "credits.lead": "Cette application est un outil de lecture et d’apprentissage ; tout le contenu ci-dessous appartient à ses ayants droit et nous ne nous l’approprions pas.",
-    c1: "Images des pages : le Mushaf de Médine du Complexe du Roi Fahd d’impression du Saint Coran, et l’édition imprimée d’al-Aṣbahānī — droits réservés à leurs éditeurs, non distribuées avec ce site.",
+    c1: "Images des pages : le Mushaf de Médine du Complexe du Roi Fahd d’impression du Saint Coran, l’édition imprimée d’al-Aṣbahānī et le mushaf d’al-Azraq — droits réservés à leurs éditeurs et ayants droit ; affichées ici dans le lecteur web pour la lecture et l’étude uniquement.",
     c2: "Texte de Warsh : Quranic Universal Library (QUL) de Tarteel — selon ses conditions.",
     c3: "Récitations : API mp3quran.net — droits aux récitateurs et au service ; diffusées en flux, non stockées dans le dépôt.",
     c4: "Tafsir : api.quran-tafseer.com — chaque tafsir appartient à ses auteurs et éditeurs.",
     c5: "Positions des juz et hizb : alquran.cloud. Hadiths : fawazahmed0/hadith-api.",
     c6: "La police « Amiri Quran » est sous licence SIL Open Font License 1.1 et est utilisée sur ce site.",
-    "credits.note": "Si vous êtes ayant droit et souhaitez retirer ou re-attribuer un élément, merci de nous contacter.",
+    "credits.note": "Si vous êtes ayant droit et souhaitez retirer ou re-attribuer un élément, merci de nous contacter, nous répondrons rapidement.",
     "footer.top": "Haut de page ↑"
   }
 };
