@@ -1,6 +1,15 @@
 {
  "editions": [
   {
+   "id": "madinah",
+   "name": "المصحف الشريف برواية حفص عن عاصم",
+   "riwaya": "hafs",
+   "version": 1,
+   "size": 51863247,
+   "url": "madinah.zip",
+   "frame": false
+  },
+  {
    "id": "asbahani",
    "name": "ورش عن نافع من طريق الأصبهاني",
    "tariq": "asbahani",
@@ -16,15 +25,6 @@
    "version": 2,
    "size": 73867988,
    "url": "azraq.zip",
-   "frame": false
-  },
-  {
-   "id": "madinah",
-   "name": "المصحف الشريف برواية حفص عن عاصم",
-   "riwaya": "hafs",
-   "version": 1,
-   "size": 51863247,
-   "url": "madinah.zip",
    "frame": false
   }
  ]

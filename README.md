@@ -27,7 +27,7 @@ From the app repo's `mushaf_app/` folder, with Flutter installed:
 Then commit and push `app/`.
 
 ## Update the editions
-- `editions/catalog.json` lists the editions (Asbahani, Azraq, Madinah). The web app only reads `id`, `name`, `riwaya`, `tariq` and `frame` from it; `url`, `size` and `version` are informational.
+- `editions/catalog.json` lists the editions. **The order matters on the web:** the first entry (Madinah, Hafs) is what a new visitor sees, and Settings lists them in this order. The web app only reads `id`, `name`, `riwaya`, `tariq` and `frame` from it; `url`, `size` and `version` are informational.
 - **Keep the data identical to the packs the Android app downloads** (the ones published in the `mushaf-warsh-data` repo's releases and catalog). To refresh an edition, download its published zip, unpack it into `editions/<id>/`, and keep only `pages/NNN.webp` and the four JSON files (`surahs`, `pages`, `regions`, `sections`). Don't copy from a local `dist/` build: it may differ from what was published.
 - Current data: Asbahani v6 (surah 2 ayah regions relabelled to the app's Warsh numbering, see `tools/fix_asbahani_baqarah.py` in the app repo), Azraq v2, Madinah v1.
 - Pages are fetched one by one, so there is no per-file size problem.
