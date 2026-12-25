@@ -36,5 +36,5 @@ Edit `js/config.js` and set `downloadUrl` to a **public** APK link. While empty,
 
 ## Notes
 - `vercel.json`: cache headers, the tafsir rewrites, and `cleanUrls` off (needed so the proxy keeps trailing slashes).
-- The landing page does not use the publishers' mushaf page images; they only ship inside the edition packs the app downloads.
+- The landing page does not use the publishers' mushaf page images; they are only served to the web reader from `/editions/`.
 - Font: Amiri Quran (SIL OFL 1.1, see `fonts/OFL-AmiriQuran.txt`).
