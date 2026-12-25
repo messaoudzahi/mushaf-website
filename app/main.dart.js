@@ -124080,7 +124080,7 @@ p.a.toString
 s=5
 return A.f(A.b1w(),$async$jH)
 case 5:m=a3
-l=A.eM("https://raw.githubusercontent.com/messaoudzahi/mushaf-warsh-data/main/catalog.json")
+l=A.eM("/editions/catalog.json")
 k=A.b6X()
 if(k==null)k=new A.xq(A.b([],t.O))
 j=$.ac()
