@@ -45,6 +45,9 @@ After a data change, visitors with an older cached copy may need one hard refres
 ## Download button (landing page)
 `js/config.js` -> `downloadUrl` points to `https://github.com/messaoudzahi/mushaf-releases/releases/latest/download/mushaf.apk`. The app repo's release workflow publishes every `v*` tag there (needs the `RELEASES_TOKEN` secret), so the link always serves the newest APK and nothing needs changing here. If `downloadUrl` is empty, the Android buttons are hidden.
 
+## Analytics
+Vercel Web Analytics (cookieless, no personal data) is loaded on `/` and `/app/` via `/_vercel/insights/script.js`. It only collects data once **Analytics is enabled** for the project in the Vercel dashboard (project → Analytics → Enable). The script returns 404 when running locally, which is harmless. `/app/index.html` is generated from `mushaf_app/web/index.html` in the app repo, where the same snippet lives, so rebuilds keep it.
+
 ## Notes
 - `vercel.json`: cache headers, the tafsir rewrites, and `cleanUrls` off (needed so the proxy keeps trailing slashes).
 - The landing page does not use the publishers' mushaf page images; they are only served to the web reader from `/editions/`.
