@@ -43,7 +43,7 @@ After a data change, visitors with an older cached copy may need one hard refres
 - No offline reading: pages always come over the network. Reminders are Android-only.
 
 ## Download button (landing page)
-Edit `js/config.js` and set `downloadUrl` to a **public** APK link. While empty, the button shows "link coming soon". The app repo is private, so its release assets can't be linked directly.
+`js/config.js` -> `downloadUrl` points to `https://github.com/messaoudzahi/mushaf-releases/releases/latest/download/mushaf.apk`. The app repo's release workflow publishes every `v*` tag there (needs the `RELEASES_TOKEN` secret), so the link always serves the newest APK and nothing needs changing here. If `downloadUrl` is empty, the Android buttons are hidden.
 
 ## Notes
 - `vercel.json`: cache headers, the tafsir rewrites, and `cleanUrls` off (needed so the proxy keeps trailing slashes).
