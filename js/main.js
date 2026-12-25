@@ -26,6 +26,10 @@
     if (titles[lang]) document.title = titles[lang];
     var brand = lang === 'ar' ? 'المصحف الشريف' : 'Al-Mushaf Ash-Sharif';
     var bl = document.querySelector('.brand'); if (bl) bl.setAttribute('aria-label', brand);
+    var ui = (window.I18N_UI || {})[lang] || {};
+    var tb = document.getElementById('theme'), mb = document.getElementById('menu');
+    if (tb && ui.theme) { tb.setAttribute('aria-label', ui.theme); tb.title = ui.theme; }
+    if (mb && ui.menu) { mb.setAttribute('aria-label', ui.menu); mb.title = ui.menu; }
     store.set('lang', lang);
   }
   document.querySelectorAll('[data-lang]').forEach(function (b) {
@@ -46,13 +50,23 @@
   });
 
   // ---- download link ----
+  // Without a public APK link the Android buttons are hidden (the web reader stays the main action).
   var url = (window.MUSHAF_SITE && window.MUSHAF_SITE.downloadUrl) || '';
   var soon = document.getElementById('download-soon');
   document.querySelectorAll('[data-download]').forEach(function (a) {
     if (url) { a.href = url; a.setAttribute('download', ''); }
-    else if (a.id === 'download-btn') { a.setAttribute('aria-disabled', 'true'); a.removeAttribute('href'); }
+    else if (a.hasAttribute('data-optional')) a.hidden = true;
   });
   if (soon) soon.hidden = !!url;
+
+  // ---- mobile menu ----
+  var menu = document.getElementById('menu'), links = document.getElementById('links');
+  if (menu && links) {
+    var setMenu = function (open) { links.classList.toggle('open', open); menu.setAttribute('aria-expanded', String(open)); };
+    menu.addEventListener('click', function () { setMenu(!links.classList.contains('open')); });
+    links.addEventListener('click', function (e) { if (e.target.tagName === 'A') setMenu(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+  }
 
   // ---- misc ----
   var y = document.getElementById('year'); if (y) y.textContent = new Date().getFullYear();

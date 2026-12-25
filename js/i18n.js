@@ -5,7 +5,7 @@ window.I18N = {
     "nav.features": "Features", "nav.editions": "Editions", "nav.how": "How it works", "nav.credits": "Credits",
     "hero.eyebrow": "Warsh and Hafs in one app", "hero.title": "Al-Mushaf Ash-Sharif",
     "hero.lead": "Read the Quran on the pages of the printed mushaf, listen to recitation, study the tafsir and track your khatma — no account, no ads.",
-    "hero.download": "Download for Android", "hero.web": "Read on the web", "hero.explore": "Explore features",
+    "hero.download": "Download for Android", "hero.web": "Read on the web", "cta.web": "Open the web reader", "hero.explore": "Explore features",
     "hero.note": "Free · Android 7+ · العربية · English · Français",
     "mock.surah": "Al-Fatiha", "mock.ayah": "Ayah 2",
     "feat.title": "Everything you need with the Mushaf", "feat.sub": "Calm reading on the mushaf pages themselves, plus tools for reflection, memorisation and consistency.",
@@ -28,7 +28,7 @@ window.I18N = {
     "how.2.t": "Pick your edition", "how.2.d": "Downloaded once and kept on your device, so you can read offline afterwards.",
     "how.3.t": "Read, listen, reflect", "how.3.d": "Tafsir and recitation need a connection the first time; audio can be saved for offline listening.",
     "cta.title": "Get Al-Mushaf Ash-Sharif", "cta.lead": "A free Android app with no account and no ads; your reading data stays on your device.",
-    "cta.button": "Download APK", "cta.soon": "The download link will be added soon.",
+    "cta.button": "Download APK", "cta.soon": "The Android download link will be added soon.",
     "cta.install": "Android may ask you to allow installs from this source the first time.",
     "credits.title": "Sources and rights", "credits.lead": "This app is a tool for reading and learning; all content below belongs to its owners and we don't claim it.",
     c1: "Mushaf page images: the Madinah Mushaf of the King Fahd Complex for the Printing of the Holy Quran, the printed Aṣbahānī edition and the Azraq mushaf — rights belong to their publishers and owners; shown here in the web reader for reading and study only.",
@@ -45,7 +45,7 @@ window.I18N = {
     "nav.features": "Fonctionnalités", "nav.editions": "Éditions", "nav.how": "Fonctionnement", "nav.credits": "Sources",
     "hero.eyebrow": "Warsh et Hafs dans une seule application", "hero.title": "Al-Mushaf Ash-Sharif",
     "hero.lead": "Lisez le Coran sur les pages du mushaf imprimé, écoutez la récitation, consultez le tafsir et suivez votre khatma — sans compte, sans publicité.",
-    "hero.download": "Télécharger pour Android", "hero.web": "Lire sur le web", "hero.explore": "Découvrir les fonctionnalités",
+    "hero.download": "Télécharger pour Android", "hero.web": "Lire sur le web", "cta.web": "Ouvrir le lecteur web", "hero.explore": "Découvrir les fonctionnalités",
     "hero.note": "Gratuit · Android 7+ · العربية · English · Français",
     "mock.surah": "Al-Fâtiha", "mock.ayah": "Verset 2",
     "feat.title": "Tout ce qu’il faut avec le Mushaf", "feat.sub": "Une lecture sereine sur les pages du mushaf, et des outils pour la méditation, la mémorisation et la régularité.",
@@ -68,7 +68,7 @@ window.I18N = {
     "how.2.t": "Choisissez votre édition", "how.2.d": "Téléchargée une fois et conservée sur votre appareil : vous lisez ensuite hors ligne.",
     "how.3.t": "Lisez, écoutez, méditez", "how.3.d": "Le tafsir et la récitation nécessitent une connexion la première fois ; l’audio peut être enregistré pour l’écoute hors ligne.",
     "cta.title": "Obtenir Al-Mushaf Ash-Sharif", "cta.lead": "Une application Android gratuite, sans compte ni publicité ; vos données de lecture restent sur votre appareil.",
-    "cta.button": "Télécharger l’APK", "cta.soon": "Le lien de téléchargement sera ajouté bientôt.",
+    "cta.button": "Télécharger l’APK", "cta.soon": "Le lien de téléchargement Android sera ajouté bientôt.",
     "cta.install": "Android peut vous demander d’autoriser l’installation depuis cette source la première fois.",
     "credits.title": "Sources et droits", "credits.lead": "Cette application est un outil de lecture et d’apprentissage ; tout le contenu ci-dessous appartient à ses ayants droit et nous ne nous l’approprions pas.",
     c1: "Images des pages : le Mushaf de Médine du Complexe du Roi Fahd d’impression du Saint Coran, l’édition imprimée d’al-Aṣbahānī et le mushaf d’al-Azraq — droits réservés à leurs éditeurs et ayants droit ; affichées ici dans le lecteur web pour la lecture et l’étude uniquement.",
@@ -85,4 +85,10 @@ window.I18N_TITLES = {
   ar: document.title,
   en: "Al-Mushaf Ash-Sharif — read the Quran in Warsh and Hafs",
   fr: "Al-Mushaf Ash-Sharif — lire le Coran en Warsh et Hafs"
+};
+
+window.I18N_UI = {
+  ar: { theme: "تبديل المظهر", menu: "القائمة" },
+  en: { theme: "Toggle theme", menu: "Menu" },
+  fr: { theme: "Changer de thème", menu: "Menu" }
 };
