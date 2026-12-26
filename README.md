@@ -37,7 +37,8 @@ Then commit and push `app/`.
 ## Caching (`vercel.json`)
 - `/editions/<id>/pages/*` (images): 7 days.
 - `/editions/**/*.json`: always revalidated, so a data fix shows up on the next reload.
-- `/app/canvaskit/*`, `/app/assets/*`: 1 day.
+- `/app/canvaskit/*`: 1 day.
+- `/app/assets/*`: always revalidated. A cached font or asset list from an older build would not match the new code (the text editions then fall back to the browser's Arabic font).
 After a data change, visitors with an older cached copy may need one hard refresh (Ctrl+Shift+R).
 
 ## Web limitations
