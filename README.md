@@ -53,5 +53,5 @@ Vercel Web Analytics (cookieless, no personal data) is loaded on `/` and `/app/`
 
 ## Notes
 - `vercel.json`: cache headers, the tafsir rewrites, and `cleanUrls` off (needed so the proxy keeps trailing slashes).
-- The landing page does not use the publishers' mushaf page images; they are only served to the web reader from `/editions/`.
+- `assets/editions/*.webp` (the cards on the landing page) show one page of each edition; three of them are the publishers' page images from `/editions/`, the two text ones are renders from the app.
 - Font: Amiri Quran (SIL OFL 1.1, see `fonts/OFL-AmiriQuran.txt`).

@@ -172,7 +172,9 @@ h1, h2, h3, p { margin: 0; }
 .card p { font-size: 15.5px; }
 .ico { width: 48px; height: 48px; display: grid; place-items: center; font-size: 24px; border-radius: 14px; background: var(--bg-alt); }
 
-.editions { grid-template-columns: repeat(3, 1fr); }
+.editions { display: flex; flex-wrap: wrap; justify-content: center; }
+.editions .ed { flex: 0 1 calc((100% - 36px) / 3); }
+.ed-shot { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: contain; background: #f7eee1; border: 1px solid var(--line); border-radius: 10px; margin-bottom: 8px; }
 .ed { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; display: flex; flex-direction: column; gap: 8px; border-top: 4px solid var(--tan); }
 .ed h3 { font-family: var(--font-quran); font-weight: 400; font-size: 26px; color: var(--brown); line-height: 1.5; }
 .ed .meta { margin-top: auto; padding-top: 10px; color: var(--muted); font-size: 14px; border-top: 1px dashed var(--line); }
@@ -208,6 +210,7 @@ h1, h2, h3, p { margin: 0; }
   .lead { margin-inline: auto; }
   .cta-row { justify-content: center; }
   .cards, .editions, .steps { grid-template-columns: 1fr 1fr; }
+  .editions .ed { flex-basis: calc((100% - 18px) / 2); }
   .links { display: none; }
   .tools { margin-inline-start: auto; }
 }
@@ -215,6 +218,7 @@ h1, h2, h3, p { margin: 0; }
   body { font-size: 16px; }
   .section { padding: 56px 0; }
   .cards, .editions, .steps { grid-template-columns: 1fr; }
+  .editions .ed { flex-basis: 100%; }
   .brand-name { font-size: 19px; }
   .hero { padding-top: 32px; }
 }
