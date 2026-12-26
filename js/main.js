@@ -59,6 +59,33 @@
   });
   if (soon) soon.hidden = !!url;
 
+  // ---- contact form ----
+  var formId = (window.MUSHAF_SITE && window.MUSHAF_SITE.contactFormId) || '';
+  var form = document.getElementById('contact-form');
+  if (formId && form) {
+    document.querySelectorAll('[data-contact]').forEach(function (el) { el.hidden = false; });
+    form.action = 'https://formspree.io/f/' + encodeURIComponent(formId);
+    // sent in place; without JavaScript support for fetch the form posts normally
+    form.addEventListener('submit', function (e) {
+      if (!window.fetch) return;
+      e.preventDefault();
+      var button = form.querySelector('button');
+      var show = function (which) {
+        form.querySelectorAll('[data-status]').forEach(function (p) { p.hidden = p.getAttribute('data-status') !== which; });
+      };
+      button.disabled = true;
+      show('');
+      fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+        .then(function (r) {
+          if (!r.ok) throw new Error(r.status);
+          form.reset();
+          show('ok');
+        })
+        .catch(function () { show('error'); })
+        .then(function () { button.disabled = false; });
+    });
+  }
+
   // ---- mobile menu ----
   var menu = document.getElementById('menu'), links = document.getElementById('links');
   if (menu && links) {

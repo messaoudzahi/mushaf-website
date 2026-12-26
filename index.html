@@ -39,6 +39,7 @@
         <a href="#editions" data-i18n="nav.editions">الطبعات</a>
         <a href="#how" data-i18n="nav.how">كيف يعمل</a>
         <a href="#credits" data-i18n="nav.credits">المصادر</a>
+        <a href="#contact" data-i18n="nav.contact" data-contact hidden>اتصل بنا</a>
       </nav>
       <div class="tools">
         <div class="lang" role="group" aria-label="language">
@@ -219,6 +220,24 @@
           <li data-i18n="c6">خط «أميري قرآن» مرخّص بموجب SIL Open Font License 1.1، وهو المستعمل في هذا الموقع.</li>
         </ul>
         <p class="note" data-i18n="credits.note">إن كنت صاحب حقوق وتريد حذف شيء أو تعديل نسبته فنرجو التواصل معنا وسنستجيب فورًا.</p>
+      </div>
+    </section>
+
+    <!-- Contact: shown only when js/config.js has a Formspree form id -->
+    <section class="section" id="contact" data-contact hidden>
+      <div class="wrap narrow">
+        <h2 class="h2" data-i18n="contact.title">اتصل بنا</h2>
+        <p class="sub" data-i18n="contact.sub">ملاحظة أو خطأ في صفحة أو طلب يخص الحقوق؟ راسلنا.</p>
+        <form class="contact" id="contact-form" method="POST">
+          <label><span data-i18n="contact.name">الاسم (اختياري)</span><input type="text" name="name" autocomplete="name" maxlength="100"></label>
+          <label><span data-i18n="contact.email">بريدك الإلكتروني</span><input type="email" name="email" autocomplete="email" required maxlength="200" dir="ltr"></label>
+          <label><span data-i18n="contact.message">رسالتك</span><textarea name="message" rows="6" required maxlength="4000" dir="auto"></textarea></label>
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button type="submit" class="btn primary" data-i18n="contact.send">إرسال</button>
+          <p class="note" data-i18n="contact.privacy">تُرسل رسالتك وبريدك عبر خدمة Formspree، ونستعملهما للرد عليك فقط.</p>
+          <p class="form-status ok" data-status="ok" role="status" data-i18n="contact.ok" hidden>وصلتنا رسالتك، جزاك الله خيرًا.</p>
+          <p class="form-status error" data-status="error" role="alert" data-i18n="contact.error" hidden>تعذّر الإرسال. حاول مرة أخرى.</p>
+        </form>
       </div>
     </section>
   </main>

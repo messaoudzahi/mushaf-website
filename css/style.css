@@ -200,6 +200,18 @@ h1, h2, h3, p { margin: 0; }
 .footer { border-top: 1px solid var(--line); padding: 22px 0; color: var(--muted); font-size: 14px; }
 .foot-in { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 
+[data-contact][hidden], .form-status[hidden] { display: none; }
+.contact { display: grid; gap: 16px; margin-top: 28px; }
+.contact label { display: grid; gap: 6px; font-weight: 700; color: var(--brown); }
+.contact input, .contact textarea { font: inherit; font-weight: 400; color: var(--text); background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; width: 100%; box-sizing: border-box; }
+.contact textarea { resize: vertical; }
+.contact .btn { justify-self: start; cursor: pointer; }
+.contact .btn:disabled { opacity: 0.55; }
+.contact .hp { display: none; }
+.form-status { font-weight: 700; }
+.form-status.ok { color: #2e7d32; }
+.form-status.error { color: #c62828; }
+
 /* ---------- reveal on scroll ---------- */
 .js .reveal { opacity: 0; transform: translateY(14px); transition: opacity 0.5s ease, transform 0.5s ease; }
 .js .reveal.in { opacity: 1; transform: none; }

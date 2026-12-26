@@ -1,6 +1,16 @@
 // Arabic is the default text inside index.html; it is captured at load and used for "ar".
 window.I18N = {
   en: {
+    "nav.contact": "Contact",
+    "contact.title": "Contact us",
+    "contact.sub": "A comment, a mistake on a page, or a rights request? Write to us.",
+    "contact.name": "Name (optional)",
+    "contact.email": "Your email",
+    "contact.message": "Your message",
+    "contact.send": "Send",
+    "contact.privacy": "Your message and email are sent through Formspree and used only to reply to you.",
+    "contact.ok": "Your message has reached us. Thank you.",
+    "contact.error": "It could not be sent. Please try again.",
     skip: "Skip to content", brand: "Al-Mushaf Ash-Sharif",
     "nav.features": "Features", "nav.editions": "Editions", "nav.how": "How it works", "nav.credits": "Credits",
     "hero.eyebrow": "Warsh and Hafs in one app", "hero.title": "Al-Mushaf Ash-Sharif",
@@ -42,6 +52,16 @@ window.I18N = {
     "footer.top": "Back to top ↑"
   },
   fr: {
+    "nav.contact": "Contact",
+    "contact.title": "Contactez-nous",
+    "contact.sub": "Une remarque, une erreur sur une page ou une demande concernant des droits ? Écrivez-nous.",
+    "contact.name": "Nom (facultatif)",
+    "contact.email": "Votre e-mail",
+    "contact.message": "Votre message",
+    "contact.send": "Envoyer",
+    "contact.privacy": "Votre message et votre e-mail sont envoyés via Formspree et ne servent qu’à vous répondre.",
+    "contact.ok": "Votre message nous est parvenu. Merci.",
+    "contact.error": "L’envoi a échoué. Veuillez réessayer.",
     skip: "Aller au contenu", brand: "Al-Mushaf Ash-Sharif",
     "nav.features": "Fonctionnalités", "nav.editions": "Éditions", "nav.how": "Fonctionnement", "nav.credits": "Sources",
     "hero.eyebrow": "Warsh et Hafs dans une seule application", "hero.title": "Al-Mushaf Ash-Sharif",
