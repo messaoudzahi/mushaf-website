@@ -209,7 +209,8 @@ h1, h2, h3, p { margin: 0; }
 .contact .btn:disabled { opacity: 0.55; }
 .contact .hp { display: none; }
 .form-status { font-weight: 700; }
-.form-status.ok { color: #2e7d32; }
+/* success: a toast that leaves by itself; errors stay under the form */
+.form-status.ok { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); z-index: 100; width: max-content; max-width: calc(100% - 32px); box-sizing: border-box; margin: 0; padding: 14px 22px; border-radius: 14px; background: #2e7d32; color: #fff; text-align: center; box-shadow: var(--shadow); }
 .form-status.error { color: #c62828; }
 
 /* ---------- reveal on scroll ---------- */

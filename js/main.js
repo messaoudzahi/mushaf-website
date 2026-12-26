@@ -65,11 +65,13 @@
   if (formId && form) {
     document.querySelectorAll('[data-contact]').forEach(function (el) { el.hidden = false; });
     form.action = 'https://formspree.io/f/' + encodeURIComponent(formId);
+    var toastTimer;
     // sent in place; without JavaScript support for fetch the form posts normally
     form.addEventListener('submit', function (e) {
       if (!window.fetch) return;
       e.preventDefault();
       var button = form.querySelector('button');
+      clearTimeout(toastTimer);
       var show = function (which) {
         form.querySelectorAll('[data-status]').forEach(function (p) { p.hidden = p.getAttribute('data-status') !== which; });
       };
@@ -80,6 +82,7 @@
           if (!r.ok) throw new Error(r.status);
           form.reset();
           show('ok');
+          toastTimer = setTimeout(function () { show(''); }, 6000);
         })
         .catch(function () { show('error'); })
         .then(function () { button.disabled = false; });
