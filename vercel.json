@@ -93,6 +93,11 @@
       "source": "/download",
       "destination": "https://github.com/messaoudzahi/mushaf-releases/releases/latest/download/mushaf.apk",
       "permanent": false
+    },
+    {
+      "source": "/download-linux",
+      "destination": "https://github.com/messaoudzahi/mushaf-releases/releases/latest/download/mushaf-linux-x64.tar.gz",
+      "permanent": false
     }
   ]
 }

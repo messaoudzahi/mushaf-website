@@ -59,6 +59,13 @@
   });
   if (soon) soon.hidden = !!url;
 
+  // ---- Linux download link (hidden when no link is set) ----
+  var linuxUrl = (window.MUSHAF_SITE && window.MUSHAF_SITE.linuxUrl) || '';
+  document.querySelectorAll('[data-download-linux]').forEach(function (a) {
+    if (linuxUrl) { a.href = linuxUrl; a.setAttribute('download', ''); }
+    else if (a.hasAttribute('data-optional')) a.hidden = true;
+  });
+
   // ---- contact form ----
   var formId = (window.MUSHAF_SITE && window.MUSHAF_SITE.contactFormId) || '';
   var form = document.getElementById('contact-form');
