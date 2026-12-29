@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /editions/
-Sitemap: https://mushaf-liart.vercel.app/sitemap.xml
+Sitemap: https://almushaf.vercel.app/sitemap.xml
