@@ -48,7 +48,7 @@ window.I18N = {
     c5: "Juz and hizb positions: alquran.cloud. Hadith: fawazahmed0/hadith-api.",
     c6: "The “Amiri Quran” font is licensed under the SIL Open Font License 1.1 and is used on this site.",
     "credits.note": "If you are a rights holder and want something removed or re-attributed, please contact us and we will respond promptly.",
-    "footer.top": "Back to top ↑"
+    "footer.privacy": "Privacy policy", "footer.top": "Back to top ↑"
   },
   fr: {
     "nav.contact": "Contact",
@@ -98,7 +98,7 @@ window.I18N = {
     c5: "Positions des juz et hizb : alquran.cloud. Hadiths : fawazahmed0/hadith-api.",
     c6: "La police « Amiri Quran » est sous licence SIL Open Font License 1.1 et est utilisée sur ce site.",
     "credits.note": "Si vous êtes ayant droit et souhaitez retirer ou re-attribuer un élément, merci de nous contacter, nous répondrons rapidement.",
-    "footer.top": "Haut de page ↑"
+    "footer.privacy": "Confidentialité", "footer.top": "Haut de page ↑"
   }
 };
 window.I18N_TITLES = {
