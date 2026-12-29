@@ -3,29 +3,67 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>سياسة الخصوصية · Privacy policy — المصحف الشريف</title>
+  <title>سياسة الخصوصية — المصحف الشريف</title>
   <meta name="theme-color" content="#7B5A45">
   <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
   <link rel="canonical" href="https://almushaf.vercel.app/privacy.html">
   <link rel="stylesheet" href="/css/style.css">
+  <style>
+    .policy { padding: 36px 0 56px; }
+    .policy .h2 { margin: 0 0 4px; }
+    .updated { margin: 0 0 20px; font-size: 14px; color: var(--muted); }
+    .policy h3 { margin: 32px 0 10px; font-size: 20px; color: var(--brown); line-height: 1.5; }
+    .points { margin: 0; padding-inline-start: 20px; }
+    .points li { margin: 0 0 8px; }
+    .points li::marker { color: var(--tan); }
+    .policy a { color: var(--brown); }
+    .js .policy article { display: none; }
+    .js .policy article.on { display: block; }
+    .policy article + article { margin-top: 48px; }
+  </style>
+  <!-- before the first paint: the theme chosen on the site, and one language at a time -->
+  <script>
+    document.documentElement.classList.add('js');
+    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
-  <main class="section">
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="/">
+        <img src="/assets/icon-192.png" width="36" height="36" alt="">
+        <span class="brand-name">المصحف الشريف</span>
+      </a>
+      <div class="tools" style="margin-inline-start:auto">
+        <div class="lang" role="group" aria-label="language">
+          <button type="button" data-lang="ar" aria-pressed="true">ع</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+        </div>
+        <button type="button" class="icon-btn" id="theme" aria-label="theme" title="theme">
+          <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.4 5.4 0 0 1-4.4 2.26 5.4 5.4 0 0 1-5.4-5.4c0-1.81.89-3.42 2.26-4.4A9.1 9.1 0 0 0 12 3z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="policy">
     <div class="wrap narrow">
-      <p><a href="/">← المصحف الشريف</a></p>
-      <h1 class="h2">سياسة الخصوصية · Privacy policy · Confidentialité</h1>
-      <p><a href="#ar">العربية</a> · <a href="#en">English</a> · <a href="#fr">Français</a></p>
       <article id="ar" lang="ar" dir="rtl">
-        <h2 class="h2">سياسة الخصوصية</h2>
-        <p class="note">آخر تحديث: ٢٩ ديسمبر ٢٠٢٦</p>
+        <h1 class="h2">سياسة الخصوصية</h1>
+        <p class="updated">آخر تحديث: ٢٩ ديسمبر ٢٠٢٦</p>
         <p>تخص هذه السياسة تطبيق «المصحف الشريف» (أندرويد ولينكس وويندوز) ونسخته على الويب وهذا الموقع. لا حسابات ولا إعلانات، ولا نبيع أي بيانات.</p>
         <h3>ما يبقى على جهازك</h3>
-        <ul class="credits">
+        <ul class="points">
           <li>علاماتك ومحفوظاتك، وتقدّم الختمة، وإحصاءات القراءة، والإعدادات، وأوقات التذكير، وما تنزّله من مصاحف وتلاوات. لا تُرسل إلينا.</li>
           <li>إن كان النسخ الاحتياطي لأندرويد مفعّلًا على هاتفك، فقد ينسخ النظام بيانات التطبيق إلى حسابك في Google، وفق إعداداتك وسياسة Google.</li>
         </ul>
         <h3>الاتصالات بخدمات خارجية</h3>
-        <ul class="credits">
+        <ul class="points">
           <li>قد يتصل التطبيق بالخدمات التالية، فتصل إليها بيانات الاتصال المعتادة مثل عنوان IP ونوع البرنامج:</li>
           <li>GitHub: قائمة المصاحف وتنزيلها.</li>
           <li>mp3quran.net: قوائم القرّاء والتلاوات.</li>
@@ -33,39 +71,38 @@
           <li>نسخة الويب: يستضيفها Vercel، وتُحمَّل بعض ملفات التشغيل والخطوط من خوادم Google.</li>
         </ul>
         <h3>إحصاءات الزيارة</h3>
-        <ul class="credits">
+        <ul class="points">
           <li>الموقع ونسخة الويب يستعملان Vercel Web Analytics، دون ملفات تعريف الارتباط، لعدّ الزيارات. التطبيق المثبّت لا يحوي أي أداة تحليل أو تتبع.</li>
         </ul>
         <h3>نموذج الاتصال</h3>
-        <ul class="credits">
+        <ul class="points">
           <li>إذا راسلتنا عبر النموذج، تصلنا رسالتك وبريدك واسمك إن كتبته عبر خدمة Formspree، ونستعملها للرد عليك فقط. نحتفظ بها ما دام الرد يحتاجها، ولك أن تطلب حذفها.</li>
         </ul>
         <h3>الأذونات على أندرويد</h3>
-        <ul class="credits">
+        <ul class="points">
           <li>الإنترنت: للتنزيل والتفسير والتلاوة.</li>
           <li>الإشعارات، و«المنبهات والتذكيرات»، والتشغيل بعد إعادة الإقلاع: لتذكيراتك فقط، ويمكنك رفضها.</li>
         </ul>
         <h3>حذف بياناتك</h3>
-        <ul class="credits">
+        <ul class="points">
           <li>امسح بيانات التطبيق أو أزله، أو امسح بيانات الموقع من المتصفح. ليس لدينا نسخة منها.</li>
         </ul>
         <h3>الاتصال بنا</h3>
-        <ul class="credits">
+        <ul class="points">
           <li><a href="/#contact">نموذج الاتصال في الموقع</a>. وسنحدّث هذه الصفحة إذا تغيّرت الممارسات.</li>
         </ul>
       </article>
-      <hr>
       <article id="en" lang="en" dir="ltr">
-        <h2 class="h2">Privacy policy</h2>
-        <p class="note">Last updated: 29 December 2026</p>
+        <h1 class="h2">Privacy policy</h1>
+        <p class="updated">Last updated: 29 December 2026</p>
         <p>This policy covers the app “Al-Mushaf Ash-Sharif” (المصحف الشريف) for Android, Linux and Windows, its web version and this website. There are no accounts and no ads, and we sell no data.</p>
         <h3>What stays on your device</h3>
-        <ul class="credits">
+        <ul class="points">
           <li>Your bookmarks, khatma progress, reading statistics, settings, reminder times, and the mushaf editions and recitations you download. They are not sent to us.</li>
           <li>If Android backup is on, the system may copy the app’s data to your Google account, according to your settings and Google’s policy.</li>
         </ul>
         <h3>Connections to other services</h3>
-        <ul class="credits">
+        <ul class="points">
           <li>The app may connect to these services, which receive the usual connection data such as your IP address and the type of program:</li>
           <li>GitHub: the list of editions and their download.</li>
           <li>mp3quran.net: reciters and recitations.</li>
@@ -73,39 +110,38 @@
           <li>Web version: hosted by Vercel; some program files and fonts are loaded from Google’s servers.</li>
         </ul>
         <h3>Visit statistics</h3>
-        <ul class="credits">
+        <ul class="points">
           <li>The website and the web version use Vercel Web Analytics, without cookies, to count visits. The installed app contains no analytics or tracking.</li>
         </ul>
         <h3>Contact form</h3>
-        <ul class="credits">
+        <ul class="points">
           <li>If you write to us, your message, your email address and your name if you give it reach us through Formspree. We use them only to answer you, keep them as long as that needs, and delete them if you ask.</li>
         </ul>
         <h3>Android permissions</h3>
-        <ul class="credits">
+        <ul class="points">
           <li>Internet: downloads, tafsir and recitation.</li>
           <li>Notifications, “Alarms &amp; reminders” and running after a restart: only for your reminders. You can refuse them.</li>
         </ul>
         <h3>Deleting your data</h3>
-        <ul class="credits">
+        <ul class="points">
           <li>Clear the app’s data or uninstall it, or clear the site’s data in your browser. We hold no copy.</li>
         </ul>
         <h3>Contact</h3>
-        <ul class="credits">
+        <ul class="points">
           <li><a href="/#contact">The contact form on the website</a>. We will update this page if our practices change.</li>
         </ul>
       </article>
-      <hr>
       <article id="fr" lang="fr" dir="ltr">
-        <h2 class="h2">Politique de confidentialité</h2>
-        <p class="note">Dernière mise à jour : 29 décembre 2026</p>
+        <h1 class="h2">Politique de confidentialité</h1>
+        <p class="updated">Dernière mise à jour : 29 décembre 2026</p>
         <p>Cette politique concerne l’application « Al-Mushaf Ash-Sharif » (المصحف الشريف) pour Android, Linux et Windows, sa version web et ce site. Pas de compte, pas de publicité, et nous ne vendons aucune donnée.</p>
         <h3>Ce qui reste sur votre appareil</h3>
-        <ul class="credits">
+        <ul class="points">
           <li>Vos marque-pages, l’avancement de la khatma, les statistiques de lecture, les réglages, les heures de rappel, ainsi que les éditions et récitations téléchargées. Rien de cela ne nous est envoyé.</li>
           <li>Si la sauvegarde Android est activée, le système peut copier les données de l’application dans votre compte Google, selon vos réglages et les règles de Google.</li>
         </ul>
         <h3>Connexions à d’autres services</h3>
-        <ul class="credits">
+        <ul class="points">
           <li>L’application peut se connecter aux services suivants, qui reçoivent les données de connexion habituelles, comme votre adresse IP et le type de programme :</li>
           <li>GitHub : la liste des éditions et leur téléchargement.</li>
           <li>mp3quran.net : les récitateurs et les récitations.</li>
@@ -113,28 +149,57 @@
           <li>Version web : hébergée par Vercel ; certains fichiers du programme et des polices sont chargés depuis les serveurs de Google.</li>
         </ul>
         <h3>Statistiques de visite</h3>
-        <ul class="credits">
+        <ul class="points">
           <li>Le site et la version web utilisent Vercel Web Analytics, sans cookies, pour compter les visites. L’application installée ne contient aucun outil d’analyse ni de suivi.</li>
         </ul>
         <h3>Formulaire de contact</h3>
-        <ul class="credits">
+        <ul class="points">
           <li>Si vous nous écrivez, votre message, votre adresse e-mail et votre nom si vous l’indiquez nous parviennent par Formspree. Nous les utilisons uniquement pour vous répondre, les conservons le temps nécessaire et les supprimons à votre demande.</li>
         </ul>
         <h3>Autorisations Android</h3>
-        <ul class="credits">
+        <ul class="points">
           <li>Internet : téléchargements, tafsir et récitation.</li>
           <li>Notifications, « Alarmes et rappels » et démarrage après redémarrage : uniquement pour vos rappels. Vous pouvez les refuser.</li>
         </ul>
         <h3>Supprimer vos données</h3>
-        <ul class="credits">
+        <ul class="points">
           <li>Effacez les données de l’application ou désinstallez-la, ou effacez les données du site dans votre navigateur. Nous n’en avons pas de copie.</li>
         </ul>
         <h3>Contact</h3>
-        <ul class="credits">
+        <ul class="points">
           <li><a href="/#contact">Le formulaire de contact du site</a>. Cette page sera mise à jour si nos pratiques changent.</li>
         </ul>
       </article>
     </div>
   </main>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var titles = { ar: 'سياسة الخصوصية — المصحف الشريف', en: 'Privacy policy — Al-Mushaf Ash-Sharif', fr: 'Politique de confidentialité — Al-Mushaf Ash-Sharif' };
+      function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+      function set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+      function show(lang) {
+        if (!titles[lang]) lang = 'ar';
+        root.lang = lang;
+        root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+        document.title = titles[lang];
+        document.querySelector('.brand-name').textContent = lang === 'ar' ? 'المصحف الشريف' : 'Al-Mushaf Ash-Sharif';
+        document.querySelectorAll('article').forEach(function (a) { a.classList.toggle('on', a.id === lang); });
+        document.querySelectorAll('[data-lang]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang)); });
+      }
+      // a link may name the language (privacy.html#en); otherwise the one chosen on the site
+      show(titles[location.hash.slice(1)] ? location.hash.slice(1) : get('lang'));
+      document.querySelectorAll('[data-lang]').forEach(function (b) {
+        b.addEventListener('click', function () { var l = b.getAttribute('data-lang'); set('lang', l); show(l); });
+      });
+      document.getElementById('theme').addEventListener('click', function () {
+        var cur = root.getAttribute('data-theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        var next = cur === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        set('theme', next);
+      });
+    })();
+  </script>
 </body>
 </html>
