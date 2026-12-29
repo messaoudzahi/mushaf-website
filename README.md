@@ -45,8 +45,16 @@ After a data change, visitors with an older cached copy may need one hard refres
 - Audio is streamed from mp3quran.net only; there is no offline audio on the web (the "offline audio" setting is hidden).
 - No offline reading: pages always come over the network. Reminders are Android-only.
 
-## Download button (landing page)
-`js/config.js` -> `downloadUrl` is `/download`, which `vercel.json` redirects to the newest APK of the public releases repo (the file is always named `mushaf.apk`, so the link never changes). The app repo's release workflow publishes every `v*` tag there (needs the `RELEASES_TOKEN` secret). If `downloadUrl` is empty, the Android buttons are hidden.
+## Download buttons (landing page)
+`js/config.js` holds three links, which `vercel.json` redirects to files of the newest release of the public releases repo. The file names never change, so neither do the links:
+
+| Link in `config.js` | Path | File | Built by (app repo, on every `v*` tag) |
+|---|---|---|---|
+| `downloadUrl` | `/download` | `mushaf.apk` | `release-apk.yml` |
+| `linuxUrl` | `/download-linux` | `mushaf-linux-x64.tar.gz` | `release-linux.yml` |
+| `windowsUrl` | `/download-windows` | `mushaf-windows-x64.zip` | `release-windows.yml` |
+
+The workflows need the `RELEASES_TOKEN` secret. A link that is empty hides its button. The button matching the visitor's system is marked as recommended (`js/main.js`).
 
 ## Contact form
 The contact section uses [Formspree](https://formspree.io). Put the form's id in `js/config.js` -> `contactFormId`; while it is empty the section and its menu link are hidden. Messages go to the address set up in the Formspree account, which does not appear on the site.

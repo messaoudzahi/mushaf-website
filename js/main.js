@@ -80,6 +80,8 @@
     : /windows|win32|win64|wow64/i.test(ua) ? '[data-download-windows]'
     : /linux|x11/i.test(ua) ? '[data-download-linux]'
     : '';
+  var tile = osSelector && document.querySelector('.os-row ' + osSelector);
+  if (tile) tile.classList.add('recommended');
   var pick = osSelector && document.querySelector('.get-in ' + osSelector);
   if (pick && !pick.hidden) {
     pick.classList.add('recommended');
