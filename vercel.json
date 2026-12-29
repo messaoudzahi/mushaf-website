@@ -98,6 +98,11 @@
       "source": "/download-linux",
       "destination": "https://github.com/messaoudzahi/mushaf-releases/releases/latest/download/mushaf-linux-x64.tar.gz",
       "permanent": false
+    },
+    {
+      "source": "/download-windows",
+      "destination": "https://github.com/messaoudzahi/mushaf-releases/releases/latest/download/mushaf-windows-x64.zip",
+      "permanent": false
     }
   ]
 }

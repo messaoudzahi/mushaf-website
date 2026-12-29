@@ -59,10 +59,15 @@
   });
   if (soon) soon.hidden = !!url;
 
-  // ---- Linux download link (hidden when no link is set) ----
+  // ---- Linux / Windows download links (hidden when no link is set) ----
   var linuxUrl = (window.MUSHAF_SITE && window.MUSHAF_SITE.linuxUrl) || '';
   document.querySelectorAll('[data-download-linux]').forEach(function (a) {
     if (linuxUrl) { a.href = linuxUrl; a.setAttribute('download', ''); }
+    else if (a.hasAttribute('data-optional')) a.hidden = true;
+  });
+  var windowsUrl = (window.MUSHAF_SITE && window.MUSHAF_SITE.windowsUrl) || '';
+  document.querySelectorAll('[data-download-windows]').forEach(function (a) {
+    if (windowsUrl) { a.href = windowsUrl; a.setAttribute('download', ''); }
     else if (a.hasAttribute('data-optional')) a.hidden = true;
   });
 
