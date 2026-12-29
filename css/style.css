@@ -115,6 +115,15 @@ h1, h2, h3, p { margin: 0; }
 .btn.ghost:hover { background: color-mix(in srgb, var(--brown) 10%, transparent); }
 .btn.big { padding: 15px 34px; font-size: 19px; }
 .btn.disabled, .btn[aria-disabled="true"] { opacity: 0.55; pointer-events: none; }
+/* The download matching the visitor's OS: filled like the primary action, with a small "recommended" pill. */
+.btn.recommended { position: relative; background: var(--brown); color: var(--on-brown); border-color: var(--brown); box-shadow: var(--shadow); }
+.btn.recommended:hover { transform: translateY(-2px); }
+.rec-badge {
+  position: absolute; top: -11px; inset-inline-start: 50%; transform: translateX(-50%);
+  white-space: nowrap; background: var(--tan); color: #3a2c20; font-size: 12px; font-weight: 700;
+  line-height: 1; padding: 4px 11px; border-radius: 999px; box-shadow: var(--shadow);
+}
+.rec-badge[hidden] { display: none; }
 
 /* ---------- hero ---------- */
 .hero { padding: 56px 0 72px; overflow: hidden; }

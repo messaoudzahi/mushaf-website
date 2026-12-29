@@ -71,6 +71,25 @@
     else if (a.hasAttribute('data-optional')) a.hidden = true;
   });
 
+  // ---- recommend the build matching the visitor's OS ----
+  // Mark the download for the detected platform (Android / Windows / Linux), reveal its "recommended"
+  // badge and lift it just below the web-reader button. macOS, iOS and anything unknown have no native
+  // build, so nothing is promoted and the web reader stays the main action.
+  var ua = (navigator.userAgent || '') + ' ' + (navigator.platform || '');
+  var osSelector = /android/i.test(ua) ? '[data-download]'
+    : /windows|win32|win64|wow64/i.test(ua) ? '[data-download-windows]'
+    : /linux|x11/i.test(ua) ? '[data-download-linux]'
+    : '';
+  var pick = osSelector && document.querySelector('.get-in ' + osSelector);
+  if (pick && !pick.hidden) {
+    pick.classList.add('recommended');
+    pick.classList.remove('ghost');
+    var badge = pick.querySelector('.rec-badge');
+    if (badge) badge.hidden = false;
+    var web = document.getElementById('web-btn');
+    if (web && web.parentNode === pick.parentNode) web.insertAdjacentElement('afterend', pick);
+  }
+
   // ---- contact form ----
   var formId = (window.MUSHAF_SITE && window.MUSHAF_SITE.contactFormId) || '';
   var form = document.getElementById('contact-form');
