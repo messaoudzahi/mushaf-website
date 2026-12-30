@@ -122,6 +122,18 @@
     });
   }
 
+  // ---- beta testing links ----
+  // The "Join the beta" section appears only when both the Google Group join URL and the Play opt-in URL are set.
+  var groupUrl = (window.MUSHAF_SITE && window.MUSHAF_SITE.testGroupUrl) || '';
+  var optInUrl = (window.MUSHAF_SITE && window.MUSHAF_SITE.testOptInUrl) || '';
+  var betaJoin = document.getElementById('beta-join');
+  var betaOpen = document.getElementById('beta-open');
+  if (groupUrl && optInUrl && betaJoin && betaOpen) {
+    betaJoin.href = groupUrl;
+    betaOpen.href = optInUrl;
+    document.querySelectorAll('[data-beta]').forEach(function (el) { el.hidden = false; });
+  }
+
   // ---- mobile menu ----
   var menu = document.getElementById('menu'), links = document.getElementById('links');
   if (menu && links) {

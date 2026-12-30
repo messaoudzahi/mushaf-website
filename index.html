@@ -39,6 +39,7 @@
         <a href="#editions" data-i18n="nav.editions">الطبعات</a>
         <a href="#how" data-i18n="nav.how">كيف يعمل</a>
         <a href="#credits" data-i18n="nav.credits">المصادر</a>
+        <a href="#beta" data-i18n="nav.beta" data-beta hidden>الاختبار</a>
         <a href="#contact" data-i18n="nav.contact" data-contact hidden>اتصل بنا</a>
       </nav>
       <div class="tools">
@@ -226,6 +227,30 @@
         </a>
         <p class="note soon" id="download-soon" hidden data-i18n="cta.soon">رابط تنزيل أندرويد سيُضاف قريبًا.</p>
         <p class="note" data-i18n="cta.install">قد يطلب أندرويد السماح بالتثبيت من هذا المصدر عند أول مرة.</p>
+      </div>
+    </section>
+
+    <!-- Beta testing: shown only when js/config.js has both testGroupUrl and testOptInUrl -->
+    <section class="section beta" id="beta" data-beta hidden>
+      <div class="wrap narrow">
+        <h2 class="h2" data-i18n="beta.title">جرّب التطبيق قبل الجميع</h2>
+        <p class="sub" data-i18n="beta.sub">انضمّ إلى برنامج الاختبار على Google Play: ثبّت أحدث نسخة قبل نشرها، وساعدنا بملاحظاتك واقتراحاتك.</p>
+        <ol class="steps">
+          <li><span class="num">١</span><div><h3 data-i18n="beta.1.t">انضمّ إلى مجموعة المختبِرين</h3><p data-i18n="beta.1.d">بحسابك على Google (نفس الحساب الذي تستعمله في متجر Play)؛ انضمامك يضيفك إلى قائمة المختبِرين تلقائيًّا.</p></div></li>
+          <li><span class="num">٢</span><div><h3 data-i18n="beta.2.t">افتح صفحة الاختبار على Google Play</h3><p data-i18n="beta.2.d">بعد الانضمام للمجموعة، افتح الرابط ووافق على المشاركة في الاختبار (قد يستغرق ظهوره بضع دقائق).</p></div></li>
+          <li><span class="num">٣</span><div><h3 data-i18n="beta.3.t">ثبّت التطبيق وأرسل ملاحظاتك</h3><p data-i18n="beta.3.d">ثبّته وحدّثه كأيّ تطبيق من المتجر، وراسلنا بما يعجبك وما تودّ تحسينه.</p></div></li>
+        </ol>
+        <div class="cta-row">
+          <a class="btn primary" id="beta-join" href="#beta" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 11a3.5 3.5 0 1 0-3.5-3.5A3.5 3.5 0 0 0 16 11zM4.5 19a5 5 0 0 1 9 0M8.5 12.5a2.75 2.75 0 1 0-2.75-2.75"/></svg>
+            <span data-i18n="beta.join">انضمّ إلى مجموعة المختبِرين</span>
+          </a>
+          <a class="btn ghost" id="beta-open" href="#beta" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M4 5.5C6.5 4.5 9.5 4.5 12 6c2.5-1.5 5.5-1.5 8-.5V19c-2.5-1-5.5-1-8 .5-2.5-1.5-5.5-1.5-8-.5z"/></svg>
+            <span data-i18n="beta.open">افتح على Google Play</span>
+          </a>
+        </div>
+        <p class="note" data-i18n="beta.note">الاختبار على أندرويد فقط. يجب الانضمام إلى المجموعة أولًا ثم فتح رابط Google Play بالحساب نفسه.</p>
       </div>
     </section>
 
