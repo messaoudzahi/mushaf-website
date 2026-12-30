@@ -71,12 +71,26 @@
     else if (a.hasAttribute('data-optional')) a.hidden = true;
   });
 
+  // ---- beta testing links ----
+  // The beta section and the Android entries (which link to it) appear only when both the Google Group join
+  // URL and the Play opt-in URL are set. Done before the OS recommendation so the Android button is visible
+  // by the time we decide what to promote.
+  var groupUrl = (window.MUSHAF_SITE && window.MUSHAF_SITE.testGroupUrl) || '';
+  var optInUrl = (window.MUSHAF_SITE && window.MUSHAF_SITE.testOptInUrl) || '';
+  var betaJoin = document.getElementById('beta-join');
+  var betaOpen = document.getElementById('beta-open');
+  if (groupUrl && optInUrl && betaJoin && betaOpen) {
+    betaJoin.href = groupUrl;
+    betaOpen.href = optInUrl;
+    document.querySelectorAll('[data-beta]').forEach(function (el) { el.hidden = false; });
+  }
+
   // ---- recommend the build matching the visitor's OS ----
   // Mark the download for the detected platform (Android / Windows / Linux), reveal its "recommended"
   // badge and lift it just below the web-reader button. macOS, iOS and anything unknown have no native
   // build, so nothing is promoted and the web reader stays the main action.
   var ua = (navigator.userAgent || '') + ' ' + (navigator.platform || '');
-  var osSelector = /android/i.test(ua) ? '[data-download]'
+  var osSelector = /android/i.test(ua) ? '[data-android]'
     : /windows|win32|win64|wow64/i.test(ua) ? '[data-download-windows]'
     : /linux|x11/i.test(ua) ? '[data-download-linux]'
     : '';
@@ -120,18 +134,6 @@
         .catch(function () { show('error'); })
         .then(function () { button.disabled = false; });
     });
-  }
-
-  // ---- beta testing links ----
-  // The "Join the beta" section appears only when both the Google Group join URL and the Play opt-in URL are set.
-  var groupUrl = (window.MUSHAF_SITE && window.MUSHAF_SITE.testGroupUrl) || '';
-  var optInUrl = (window.MUSHAF_SITE && window.MUSHAF_SITE.testOptInUrl) || '';
-  var betaJoin = document.getElementById('beta-join');
-  var betaOpen = document.getElementById('beta-open');
-  if (groupUrl && optInUrl && betaJoin && betaOpen) {
-    betaJoin.href = groupUrl;
-    betaOpen.href = optInUrl;
-    document.querySelectorAll('[data-beta]').forEach(function (el) { el.hidden = false; });
   }
 
   // ---- mobile menu ----
