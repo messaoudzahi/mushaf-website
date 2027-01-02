@@ -148,7 +148,6 @@ a.os:hover { transform: translateY(-2px); }
 .phone {
   position: relative; width: min(290px, 78vw); aspect-ratio: 9 / 18.5; padding: 10px;
   border-radius: 38px; background: #2b2220; box-shadow: var(--shadow), 0 0 0 2px #3a2f2b inset;
-  transform: rotate(-2deg);
 }
 .phone-notch { position: absolute; top: 14px; inset-inline: 0; margin-inline: auto; width: 74px; height: 18px; border-radius: 12px; background: #120d0b; z-index: 3; }
 .screen { height: 100%; border-radius: 30px; overflow: hidden; background: var(--bg); display: flex; flex-direction: column; }
