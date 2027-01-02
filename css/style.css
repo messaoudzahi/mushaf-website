@@ -197,6 +197,7 @@ a.os:hover { transform: translateY(-2px); }
 .ed h3 { font-family: var(--font-quran); font-weight: 400; font-size: 26px; color: var(--brown); line-height: 1.5; }
 .ed .meta { margin-top: auto; padding-top: 10px; color: var(--muted); font-size: 14px; border-top: 1px dashed var(--line); }
 .tag { align-self: flex-start; font-size: 13px; font-weight: 700; padding: 2px 12px; border-radius: 999px; background: color-mix(in srgb, var(--tan) 35%, transparent); color: var(--brown); }
+.tag.new { display: inline-block; margin-top: 10px; }
 .tag.hafs { background: color-mix(in srgb, var(--brown) 18%, transparent); }
 
 .steps { list-style: none; padding: 0; margin: 36px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
